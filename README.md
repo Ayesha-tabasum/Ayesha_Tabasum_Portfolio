@@ -1,16 +1,104 @@
-# React + Vite
+# Ayesha Tabasum | Personal Portfolio
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A modern and responsive personal portfolio website showcasing my journey as a Computer Science student and Full-Stack Developer. This portfolio highlights my technical skills, projects, experience, and passion for building creative and user-friendly web applications.
 
-Currently, two official plugins are available:
+## ✨ About the Project
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+This portfolio is designed with a clean, elegant, and minimal lavender-purple aesthetic. It provides visitors with an overview of my background, technical expertise, and development projects through an interactive and visually appealing interface.
 
-## React Compiler
+## 🚀 Features
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- Modern and responsive design
+- Elegant lavender and purple color palette
+- Interactive project showcase
+- Horizontal project slider with scroll snapping
+- Dedicated About section
+- Categorized technical skills
+- Toolbox section
+- Smooth scrolling and navigation
+- Contact information and social links
+- Mobile-friendly layout
 
-## Expanding the ESLint configuration
+## 🛠️ Tech Stack
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+**Frontend**
+- React.js
+- JavaScript
+- HTML5
+- CSS3
+
+**Tools**
+- VS Code
+- Git
+- GitHub
+- Vite
+
+## 📂 Project Structure
+
+```text
+Ayesha_Tabasum_Portfolio/
+│
+├── public/
+│
+├── src/
+│   ├── assets/
+│   ├── components/
+│   ├── pages/
+│   ├── App.jsx
+│   ├── App.css
+│   ├── index.css
+│   └── main.jsx
+│
+├── index.html
+├── package.json
+├── package-lock.json
+├── vite.config.js
+└── README.md
+```
+
+## ⚙️ Installation & Setup
+
+Clone the repository:
+
+```bash
+git clone https://github.com/Ayesha-tabasum/Ayesha_Tabasum_Portfolio.git
+```
+
+Navigate to the project directory:
+
+```bash
+cd Ayesha_Tabasum_Portfolio
+```
+
+Install dependencies:
+
+```bash
+npm install
+```
+
+Start the development server:
+
+```bash
+npm run dev
+```
+
+Open the local URL provided by Vite in your browser.
+
+## 👩‍💻 About Me
+
+**Ayesha Tabasum**
+
+BS Computer Science Student | Full-Stack Developer
+
+I enjoy building web applications, exploring new technologies, and turning creative ideas into functional digital experiences.
+
+## 🔗 Connect With Me
+
+- **GitHub:** [Ayesha-tabasum](https://github.com/Ayesha-tabasum)
+- **LinkedIn:** [Ayesha Tabasum](https://linkedin.com/in/ayeshatabasum123)
+
+---
+
+⭐ If you like my work, feel free to star this repository!
+
+**Designed & Developed by Ayesha Tabasum | © 2026**
