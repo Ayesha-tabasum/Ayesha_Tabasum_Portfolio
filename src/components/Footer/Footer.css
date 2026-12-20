@@ -1,0 +1,44 @@
+
+.footer {
+  width: 100%;
+  min-height: 65px;
+  padding: 20px 15px;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  background: #493064;
+  color: #ffffff;
+
+  text-align: center;
+  border-top: 1px solid rgba(212, 148, 228, 0.3);
+}
+
+.footer p {
+  margin: 0;
+  font-size: 14px;
+  font-weight: 400;
+  letter-spacing: 0.3px;
+  line-height: 1.7;
+}
+
+.footer span {
+  color: #d494e4;
+  font-weight: 700;
+}
+
+
+/* RESPONSIVE */
+
+@media (max-width: 480px) {
+
+  .footer {
+    padding: 18px 12px;
+  }
+
+  .footer p {
+    font-size: 12px;
+  }
+
+}

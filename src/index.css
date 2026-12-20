@@ -1,0 +1,39 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  width: 100%;
+  min-height: 100%;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  overflow-x: hidden;
+  
+}
+
+#root {
+  min-height: 100vh;
+}
+
+:root {
+  --bg-main: #EDE5F3;
+  --bg-light: #F7F3FA;
+  --bg-card: #FFFFFF;
+
+  --purple-dark: #493456;
+  --purple-primary: #725184;
+  --purple-accent: #A987C5;
+  --lavender: #D8C5E8;
+
+  --text-dark: #392A45;
+  --text-muted: #75677F;
+  --border: #DFD2E9;
+}
